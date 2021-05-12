@@ -1,0 +1,5 @@
+1. [Лабораторная работа](https://github.com/gkwd/os-intro/tree/master/lab001)
+2. [Лабораторная работа](https://github.com/gkwd/os-intro/tree/master/lab002)
+3. [Лабораторная работа](https://github.com/gkwd/os-intro/tree/master/lab003)
+4. [Лабораторная работа](https://github.com/gkwd/os-intro/tree/master/lab004)
+5. [Лабораторная работа](https://github.com/gkwd/os-intro/tree/master/lab005)
