@@ -14,3 +14,8 @@
 > ### [Лабораторная работа №8](https://github.com/gkwd/os-intro/tree/master/lab008)
   * [Видео Часть 1](https://www.youtube.com/watch?v=PVFMbyB7naE)
   * [Видео Часть 2](https://www.youtube.com/watch?v=3EQr6o-HbJE)
+> ### [Лабораторная работа №11](https://github.com/gkwd/os-intro/tree/master/lab011#readme)
+  * [Видео Часть 1](https://youtu.be/i6db4hguh4A)
+  * [Видео Часть 2](https://youtu.be/xHwwPXLpzIs)
+  * [Видео Часть 3](https://youtu.be/LpBXKAn-INg)
+  * [Видео Часть 4](https://youtu.be/I2CcxgwxWm8)
